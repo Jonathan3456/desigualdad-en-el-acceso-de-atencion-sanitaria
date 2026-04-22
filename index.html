@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ODS 3 - Salud</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header class="header">
+  <h1>ODS 3</h1>
+  <nav>
+    <a onclick="showSection('inicio')">Inicio</a>
+    <a onclick="showSection('carrusel')">ODS</a>
+    <a onclick="showSection('equipo')">Equipo</a>
+  </nav>
+</header>
+
+<!-- INICIO -->
+<section id="inicio" class="section active">
+
+  <!-- MARQUESINA -->
+  <div class="marquee">
+    <div class="track">
+      🌍 Salud para todos • 🚑 Acceso desigual • 💊 Falta de recursos • 🏥 Atención universal •
+    </div>
+  </div>
+
+  <h2>Bienvenido</h2>
+  <p>Explora la problemática global de la desigualdad en el acceso a la atención sanitaria.</p>
+
+  <!-- IMÁGENES -->
+  <div class="galeria">
+    <img src="https://images.unsplash.com/photo-1584515933487-779824d29309">
+    <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289">
+    <img src="a.webp">
+  </div>
+
+</section>
+
+<!-- ODS -->
+<section id="carrusel" class="section">
+
+  <h2>Desigualdad en el acceso a la salud</h2>
+
+  <p>
+    La desigualdad en el acceso a la atención sanitaria es uno de los principales problemas globales.
+    Millones de personas no tienen acceso a servicios básicos de salud debido a factores económicos,
+    geográficos y sociales.
+  </p>
+
+  <ul>
+    <li>Más del 50% de la población mundial no tiene acceso completo a servicios esenciales.</li>
+    <li>Las zonas rurales tienen menos hospitales y médicos.</li>
+    <li>Los costos médicos son una barrera importante.</li>
+  </ul>
+
+  <!-- GRÁFICA -->
+  <canvas id="chart"></canvas>
+
+  <!-- CARRUSEL -->
+  <div class="carousel">
+    <div class="slides" id="slides">
+      <div class="slide"><p>Falta de hospitales en zonas rurales</p></div>
+      <div class="slide"><p>Altos costos médicos</p></div>
+      <div class="slide"><p>Desigualdad global en salud</p></div>
+    </div>
+
+    <button onclick="prevSlide()">⬅</button>
+    <button onclick="nextSlide()">➡</button>
+  </div>
+
+</section>
+
+<!-- EQUIPO -->
+<section id="equipo" class="section">
+  <h2>Equipo</h2>
+
+  <div class="team">
+    <div class="card">Regina Danae Peña Benites</div>
+    <div class="card">Diego Nicolas Sanchez Gonzalez</div>
+    <div class="card">Mariana Teresita Florez Rodriguez</div>
+    <div class="card">Carlos Dylan Garcia Aguilar</div>
+  </div>
+</section>
+
+<script src="app.js"></script>
+
+</body>
+</html>
